@@ -1,0 +1,17 @@
+SALES DATA ANALYSIS - BUSINESS INSIGHTS
+=======================================================
+Total Revenue: 2,297,200.86
+Total Quantity Sold: 37,873
+Total Transactions: 5,009
+Average Transaction Value: 458.61
+-------------------------------------------------------
+Best Performing Product: Canon imageCLASS 2200 Advanced Copier
+Best Performing City: New York City
+Best Performing Category: Technology
+Highest Sales Month: 2017-11
+-------------------------------------------------------
+Total Profit: 286,397.02
+Overall Profit Margin: 12.47%
+Loss-making Records: 1,871
+Most Profitable Category: Technology
+=======================================================
